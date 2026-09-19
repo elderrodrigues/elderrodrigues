@@ -28,14 +28,14 @@
 
   <!-- keys — stacked bilingual pairs, font-size 10 -->
   <g font-family="'Courier New',Courier,monospace" font-size="10" fill="#7F3FBF" opacity="0.75">
-    <text x="46" y="72">name / nombre</text>
-    <text x="46" y="84">nome / 姓名</text>
+    <text x="46" y="72">SURNAME / APELLIDO</text>
+    <text x="46" y="84">SOBRENOME / 姓</text>
 
-    <text x="46" y="106">born / nacido</text>
-    <text x="46" y="118">nascido / 出生</text>
+    <text x="46" y="106">GIVEN NAMES / NOMBRE</text>
+    <text x="46" y="118">NOME / 名称</text>
 
-    <text x="46" y="140">role / rol</text>
-    <text x="46" y="152">cargo / 职位</text>
+    <text x="46" y="140">NATIONALITY / NACIONALIDAD</text>
+    <text x="46" y="152">NACIONALIDADE / 国籍</text>
 
     <text x="46" y="174">degree / carrera</text>
     <text x="46" y="186">curso / 学历</text>
@@ -59,11 +59,11 @@
 
   <!-- values — font-size 13, vertically centered in each row -->
   <g font-family="'Courier New',Courier,monospace" font-size="13">
-    <text x="218" y="80"  fill="#E0D4FF">"Eduardo Souza Rodrigues"</text>
-    <text x="218" y="112" fill="#A9FEF7">"2005 · Campinas, SP"</text>
-    <text x="218" y="144" fill="#A9FEF7">"Developer"</text>
-    <text x="218" y="176" fill="#A9FEF7">"ADS — Universidade São Francisco"</text>
-    <text x="218" y="208" fill="#C9B8FF">"Técnico em Informática — SENAC 🏆"</text>
+    <text x="218" y="80"  fill="#E0D4FF">"SOUZA RODRIGUES"</text>
+    <text x="218" y="112" fill="#A9FEF7">"EDUARDO"</text>
+    <text x="218" y="144" fill="#A9FEF7">"BRASILEIRO / BRAZILIAN / 巴西人"</text>
+    <text x="218" y="176" fill="#A9FEF7">"SYSTEMS ANALYSIS AND DEVELOPMENT / 系统分析与开发"</text>
+    <text x="218" y="208" fill="#C9B8FF">"IT / TI | 信息技术"</text>
     <text x="218" y="240" fill="#A9FEF7">"web apps · open-source · AI agents"</text>
   </g>
 

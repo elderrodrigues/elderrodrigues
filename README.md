@@ -24,6 +24,12 @@
 <!-- ── CONNECT / FOOTER ────────────────────────────────────────────── -->
 <img src="assets/06-connect.svg" alt="Connect" width="100%"/>
 
+<div align="center">
+  <img src="assets/07-lattes.svg" alt="CV Lattes QR code" width="220"/>
+  <br/>
+  <sub><strong>CV Lattes</strong></sub>
+</div>
+
 <br/><br/>
 <!-- ── CONTRIBUTION SNAKE ──────────────────────────────────────────── -->
 <picture>

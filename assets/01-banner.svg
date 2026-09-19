@@ -116,7 +116,7 @@
     font-size="36" font-weight="700"
     fill="url(#nameGrad)"
     text-anchor="middle" letter-spacing="4"
-    filter="url(#g6)">EDUARDO S. RODRIGUES</text>
+    filter="url(#g6)">RODRIGUES, E. S.</text>
 
   <!-- role — single clean word, 4 languages -->
   <text x="400" y="162"
@@ -128,7 +128,7 @@
   <text x="400" y="187"
     font-family="'Courier New',Courier,monospace"
     font-size="11" fill="#A9FEF7"
-    text-anchor="middle" letter-spacing="3" opacity="0.55">CAMPINAS, SP  ·  BRAZIL</text>
+    text-anchor="middle" letter-spacing="3" opacity="0.55">CAMPINAS, SP  ·  BRAZIL 巴西</text>
 
   <!-- separator -->
   <line x1="200" y1="204" x2="374" y2="204" stroke="url(#sepGrad)" stroke-width="0.8"/>

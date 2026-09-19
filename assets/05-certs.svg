@@ -40,8 +40,8 @@
   <text x="108" y="80"  font-family="'Courier New',Courier,monospace" font-size="13" font-weight="700" fill="#A9FEF7">University of Michigan</text>
   <text x="108" y="96"  font-family="'Courier New',Courier,monospace" font-size="11" fill="#C9B8FF" opacity="0.7">Web Design for Everybody · 2023</text>
   <text x="108" y="110" font-family="'Courier New',Courier,monospace" font-size="10" fill="#7F3FBF" opacity="0.7">HTML | CSS | JS | Responsive | Bootstrap</text>
-  <rect x="108" y="116" width="90" height="14" rx="7" fill="#A9FEF7" opacity="0.1" stroke="#A9FEF7" stroke-width="0.5"/>
-  <text x="153" y="127" font-family="'Courier New',Courier,monospace" font-size="9" fill="#A9FEF7" text-anchor="middle" letter-spacing="1">COMPLETED · 已完成</text>
+  <rect x="108" y="116" width="182" height="14" rx="7" fill="#A9FEF7" opacity="0.1" stroke="#A9FEF7" stroke-width="0.5"/>
+  <text x="199" y="127" font-family="'Courier New',Courier,monospace" font-size="8.4" fill="#A9FEF7" text-anchor="middle" letter-spacing="0.7">COMPLETED · 已完成</text>
 
   <!-- CERT 2 — y_center=158 -->
   <circle cx="84" cy="158" r="6" fill="#C9B8FF" opacity="0.9">
@@ -51,8 +51,8 @@
   <text x="108" y="154" font-family="'Courier New',Courier,monospace" font-size="13" font-weight="700" fill="#C9B8FF">ServiceNow</text>
   <text x="108" y="170" font-family="'Courier New',Courier,monospace" font-size="11" fill="#A9FEF7" opacity="0.7">Bootcamps + Generative AI · 2023–2024</text>
   <text x="108" y="184" font-family="'Courier New',Courier,monospace" font-size="10" fill="#7F3FBF" opacity="0.7">Shark #4 and #8 | Cask Camp | Now Learning AI</text>
-  <rect x="108" y="190" width="90" height="14" rx="7" fill="#C9B8FF" opacity="0.1" stroke="#C9B8FF" stroke-width="0.5"/>
-  <text x="153" y="201" font-family="'Courier New',Courier,monospace" font-size="9" fill="#C9B8FF" text-anchor="middle" letter-spacing="1">COMPLETED · 已完成</text>
+  <rect x="108" y="190" width="182" height="14" rx="7" fill="#C9B8FF" opacity="0.1" stroke="#C9B8FF" stroke-width="0.5"/>
+  <text x="199" y="201" font-family="'Courier New',Courier,monospace" font-size="8.4" fill="#C9B8FF" text-anchor="middle" letter-spacing="0.7">COMPLETED · 已完成</text>
 
   <!-- CERT 3 — y_center=232 -->
   <circle cx="84" cy="232" r="6" fill="#A9FEF7" opacity="0.9">
@@ -62,8 +62,8 @@
   <text x="108" y="228" font-family="'Courier New',Courier,monospace" font-size="13" font-weight="700" fill="#A9FEF7">AI &amp; Data — Alura</text>
   <text x="108" y="244" font-family="'Courier New',Courier,monospace" font-size="11" fill="#C9B8FF" opacity="0.7">Imersão Series · 2024–2026</text>
   <text x="108" y="258" font-family="'Courier New',Courier,monospace" font-size="10" fill="#7F3FBF" opacity="0.7">Gemini | Back-End | Python Data · AI Agents</text>
-  <rect x="108" y="264" width="90" height="14" rx="7" fill="#A9FEF7" opacity="0.1" stroke="#A9FEF7" stroke-width="0.5"/>
-  <text x="153" y="275" font-family="'Courier New',Courier,monospace" font-size="9" fill="#A9FEF7" text-anchor="middle" letter-spacing="1">COMPLETED · 已完成</text>
+  <rect x="108" y="264" width="182" height="14" rx="7" fill="#A9FEF7" opacity="0.1" stroke="#A9FEF7" stroke-width="0.5"/>
+  <text x="199" y="275" font-family="'Courier New',Courier,monospace" font-size="8.4" fill="#A9FEF7" text-anchor="middle" letter-spacing="0.7">COMPLETED · 已完成</text>
 
   <!-- CERT 4 — y_center=306 -->
   <circle cx="84" cy="306" r="6" fill="#C9B8FF" opacity="0.9">
@@ -73,8 +73,8 @@
   <text x="108" y="302" font-family="'Courier New',Courier,monospace" font-size="13" font-weight="700" fill="#C9B8FF">Mobile &amp; Fundamentals</text>
   <text x="108" y="318" font-family="'Courier New',Courier,monospace" font-size="11" fill="#A9FEF7" opacity="0.7">Fundação Bradesco + HarvardX + SENAC · 2022–2026</text>
   <text x="108" y="332" font-family="'Courier New',Courier,monospace" font-size="10" fill="#7F3FBF" opacity="0.7">Android Studio | IT | OOP | Accessibility</text>
-  <rect x="108" y="338" width="90" height="14" rx="7" fill="#C9B8FF" opacity="0.1" stroke="#C9B8FF" stroke-width="0.5"/>
-  <text x="153" y="349" font-family="'Courier New',Courier,monospace" font-size="9" fill="#C9B8FF" text-anchor="middle" letter-spacing="1">COMPLETED · 已完成</text>
+  <rect x="108" y="338" width="182" height="14" rx="7" fill="#C9B8FF" opacity="0.1" stroke="#C9B8FF" stroke-width="0.5"/>
+  <text x="199" y="349" font-family="'Courier New',Courier,monospace" font-size="8.4" fill="#C9B8FF" text-anchor="middle" letter-spacing="0.7">COMPLETED · 已完成</text>
 
   <!-- CERT 5 — y_center=383, in progress -->
   <circle cx="84" cy="383" r="6" fill="#7F3FBF" opacity="0.7" stroke="#A9FEF7" stroke-width="1">
