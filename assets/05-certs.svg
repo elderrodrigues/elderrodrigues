@@ -37,9 +37,9 @@
     <animate attributeName="opacity" values="0.9;0.4;0.9" dur="3s" repeatCount="indefinite"/>
   </circle>
   <circle cx="84" cy="84" r="2.5" fill="#fff"/>
-  <text x="108" y="80"  font-family="'Courier New',Courier,monospace" font-size="13" font-weight="700" fill="#A9FEF7">University of Michigan</text>
-  <text x="108" y="96"  font-family="'Courier New',Courier,monospace" font-size="11" fill="#C9B8FF" opacity="0.7">Web Design for Everybody · 2023</text>
-  <text x="108" y="110" font-family="'Courier New',Courier,monospace" font-size="10" fill="#7F3FBF" opacity="0.7">HTML | CSS | JS | Responsive | Bootstrap</text>
+  <text x="108" y="80"  font-family="'Courier New',Courier,monospace" font-size="13" font-weight="700" fill="#A9FEF7">UMICH + Mobile &amp; Fundamentals</text>
+  <text x="108" y="96"  font-family="'Courier New',Courier,monospace" font-size="11" fill="#C9B8FF" opacity="0.7">Web Design + Bradesco + HarvardX + SENAC · 2022 - 2026</text>
+  <text x="108" y="110" font-family="'Courier New',Courier,monospace" font-size="10" fill="#7F3FBF" opacity="0.7">FRONT-END | Android Studio | IT | OOP</text>
   <rect x="108" y="116" width="182" height="14" rx="7" fill="#A9FEF7" opacity="0.1" stroke="#A9FEF7" stroke-width="0.5"/>
   <text x="199" y="127" font-family="'Courier New',Courier,monospace" font-size="8.4" fill="#A9FEF7" text-anchor="middle" letter-spacing="0.7">COMPLETED · 已完成</text>
 
@@ -48,9 +48,9 @@
     <animate attributeName="opacity" values="0.9;0.4;0.9" dur="3s" begin="0.6s" repeatCount="indefinite"/>
   </circle>
   <circle cx="84" cy="158" r="2.5" fill="#fff"/>
-  <text x="108" y="154" font-family="'Courier New',Courier,monospace" font-size="13" font-weight="700" fill="#C9B8FF">ServiceNow</text>
-  <text x="108" y="170" font-family="'Courier New',Courier,monospace" font-size="11" fill="#A9FEF7" opacity="0.7">Bootcamps + Generative AI · 2023–2024</text>
-  <text x="108" y="184" font-family="'Courier New',Courier,monospace" font-size="10" fill="#7F3FBF" opacity="0.7">Shark #4 and #8 | Cask Camp | Now Learning AI</text>
+  <text x="108" y="154" font-family="'Courier New',Courier,monospace" font-size="13" font-weight="700" fill="#C9B8FF">ServiceNow + AI &amp; Data — Alura</text>
+  <text x="108" y="170" font-family="'Courier New',Courier,monospace" font-size="11" fill="#A9FEF7" opacity="0.7">Bootcamps + Imersão Series· 2023–2026</text>
+  <text x="108" y="184" font-family="'Courier New',Courier,monospace" font-size="10" fill="#7F3FBF" opacity="0.7">Shark #4 and #8 | Cask Camp | GENERATIVE AND AGENTIC AI | Back-End | Python Data</text>
   <rect x="108" y="190" width="182" height="14" rx="7" fill="#C9B8FF" opacity="0.1" stroke="#C9B8FF" stroke-width="0.5"/>
   <text x="199" y="201" font-family="'Courier New',Courier,monospace" font-size="8.4" fill="#C9B8FF" text-anchor="middle" letter-spacing="0.7">COMPLETED · 已完成</text>
 
@@ -59,9 +59,9 @@
     <animate attributeName="opacity" values="0.9;0.4;0.9" dur="3s" begin="1.2s" repeatCount="indefinite"/>
   </circle>
   <circle cx="84" cy="232" r="2.5" fill="#fff"/>
-  <text x="108" y="228" font-family="'Courier New',Courier,monospace" font-size="13" font-weight="700" fill="#A9FEF7">AI &amp; Data — Alura</text>
-  <text x="108" y="244" font-family="'Courier New',Courier,monospace" font-size="11" fill="#C9B8FF" opacity="0.7">Imersão Series · 2024–2026</text>
-  <text x="108" y="258" font-family="'Courier New',Courier,monospace" font-size="10" fill="#7F3FBF" opacity="0.7">Gemini | Back-End | Python Data · AI Agents</text>
+  <text x="108" y="228" font-family="'Courier New',Courier,monospace" font-size="13" font-weight="700" fill="#A9FEF7">Federal Republic of Lostisland</text>
+  <text x="108" y="244" font-family="'Courier New',Courier,monospace" font-size="11" fill="#C9B8FF" opacity="0.7">Completed at the National Academy · 2026</text>
+  <text x="108" y="258" font-family="'Courier New',Courier,monospace" font-size="10" fill="#7F3FBF" opacity="0.7">Legal Order | Becoming a Citizen | How Lostisland is Governed | Constitution  | Story &amp; Symbols</text>
   <rect x="108" y="264" width="182" height="14" rx="7" fill="#A9FEF7" opacity="0.1" stroke="#A9FEF7" stroke-width="0.5"/>
   <text x="199" y="275" font-family="'Courier New',Courier,monospace" font-size="8.4" fill="#A9FEF7" text-anchor="middle" letter-spacing="0.7">COMPLETED · 已完成</text>
 
@@ -70,13 +70,13 @@
     <animate attributeName="opacity" values="0.9;0.4;0.9" dur="3s" begin="1.8s" repeatCount="indefinite"/>
   </circle>
   <circle cx="84" cy="306" r="2.5" fill="#fff"/>
-  <text x="108" y="302" font-family="'Courier New',Courier,monospace" font-size="13" font-weight="700" fill="#C9B8FF">Mobile &amp; Fundamentals</text>
-  <text x="108" y="318" font-family="'Courier New',Courier,monospace" font-size="11" fill="#A9FEF7" opacity="0.7">Fundação Bradesco + HarvardX + SENAC · 2022–2026</text>
-  <text x="108" y="332" font-family="'Courier New',Courier,monospace" font-size="10" fill="#7F3FBF" opacity="0.7">Android Studio | IT | OOP | Accessibility</text>
+  <text x="108" y="302" font-family="'Courier New',Courier,monospace" font-size="13" font-weight="700" fill="#C9B8FF">ADS @ USF.EDU.BR</text>
+  <text x="108" y="318" font-family="'Courier New',Courier,monospace" font-size="11" fill="#A9FEF7" opacity="0.7"> System Analisys and Devlopment · 2024 – present</text>
+  <text x="108" y="332" font-family="'Courier New',Courier,monospace" font-size="10" fill="#7F3FBF" opacity="0.7">FRONT-END | BACK-END | SQL | OOP</text>
   <rect x="108" y="338" width="182" height="14" rx="7" fill="#C9B8FF" opacity="0.1" stroke="#C9B8FF" stroke-width="0.5"/>
-  <text x="199" y="349" font-family="'Courier New',Courier,monospace" font-size="8.4" fill="#C9B8FF" text-anchor="middle" letter-spacing="0.7">COMPLETED · 已完成</text>
+  <text x="199" y="349" font-family="'Courier New',Courier,monospace" font-size="8.4" fill="#C9B8FF" text-anchor="middle" letter-spacing="0.7">en curso · em andamento · 进行中</text>
 
-  <!-- CERT 5 — y_center=383, in progress -->
+  <!-- CERT 5 — y_center=383, in progress 
   <circle cx="84" cy="383" r="6" fill="#7F3FBF" opacity="0.7" stroke="#A9FEF7" stroke-width="1">
     <animate attributeName="opacity" values="0.7;1;0.7" dur="1.5s" repeatCount="indefinite"/>
   </circle>
@@ -84,7 +84,8 @@
     <animate attributeName="opacity" values="0.5;1;0.5" dur="1.5s" repeatCount="indefinite"/>
   </circle>
   <text x="108" y="379" font-family="'Courier New',Courier,monospace" font-size="12" fill="#7F3FBF" opacity="0.85">ADS @ USF.EDU.BR</text>
-  <text x="108" y="394" font-family="'Courier New',Courier,monospace" font-size="10" fill="#A9FEF7" opacity="0.5">2024 – present · en curso · em andamento · 进行中</text>
+  <text x="108" y="394" font-family="'Courier New',Courier,monospace" font-size="10" fill="#A9FEF7" opacity="0.5">2024 – present · </text>
+--> 
 
   <!-- footer -->
   <line x1="46" y1="424" x2="754" y2="424" stroke="#7F3FBF" stroke-width="0.5" opacity="0.22"/>

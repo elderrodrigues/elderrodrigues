@@ -51,7 +51,7 @@
 
     <text x="60"  y="172" fill="#7F3FBF" opacity="0.7">Portfolio</text>
     <text x="158" y="172" fill="#A9FEF7" opacity="0.2">·</text>
-    <text x="176" y="172" fill="#A9FEF7" opacity="0.6">eduardo2580.github.io</text>
+    <text x="176" y="172" fill="#A9FEF7" opacity="0.6">github.com/elderrodrigues</text>
 
     <text x="60"  y="202" fill="#7F3FBF" opacity="0.7">ORCID</text>
     <text x="158" y="202" fill="#A9FEF7" opacity="0.2">·</text>
@@ -68,7 +68,7 @@
   <!-- copyright -->
   <text x="400" y="268"
     font-family="'Courier New',Courier,monospace" font-size="10"
-    fill="#7F3FBF" text-anchor="middle" opacity="0.4">© 2023-2026 All rights reserved | RODRIGUES, E. S.</text>
+    fill="#7F3FBF" text-anchor="middle" opacity="0.4">© 2023-2026 All rights reserved | ELDER RODRIGUES</text>
 
   <!-- heartbeat -->
   <circle cx="400" cy="288" r="3" fill="#A9FEF7" opacity="0.55" filter="url(#g3)">
