@@ -7,6 +7,9 @@
 <div align="center">
 
 <!-- ── BANNER ──────────────────────────────────────────────────────── -->
+<img src="assets/warning.svg" alt="Eduardo Souza Rodrigues" width="100%"/>
+
+<!-- ── BANNER ──────────────────────────────────────────────────────── -->
 <img src="assets/01-banner.svg" alt="Eduardo Souza Rodrigues" width="100%"/>
 
 <!-- ── ABOUT ───────────────────────────────────────────────────────── -->

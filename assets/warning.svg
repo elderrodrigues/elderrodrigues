@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff2a2a"/>
+      <stop offset="1" stop-color="#7a0000"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0.5" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="copy">
+      <text x="450" y="170" font-family="Arial, Helvetica, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="bold" text-anchor="middle">I'm no longer using GitHub to host my projects</text>
+      <text x="450" y="198" font-family="Arial, Helvetica, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="16" text-anchor="middle">Reason: I want full control over my code and data.</text>
+      <text x="450" y="244" font-family="Arial, Helvetica, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="bold" text-anchor="middle">Não uso mais o GitHub para hospedar meus projetos</text>
+      <text x="450" y="272" font-family="Arial, Helvetica, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="16" text-anchor="middle">Motivo: quero controle total sobre meu código e meus dados.</text>
+      <text x="450" y="314" font-family="Arial, Helvetica, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="bold" text-anchor="middle">Ya no uso GitHub para alojar mis proyectos</text>
+      <text x="450" y="342" font-family="Arial, Helvetica, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="16" text-anchor="middle">Motivo: quiero control total sobre mi código y mis datos.</text>
+      <text x="450" y="384" font-family="Arial, Helvetica, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="bold" text-anchor="middle">我不再使用 GitHub 托管我的项目</text>
+      <text x="450" y="408" font-family="Arial, Helvetica, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="16" text-anchor="middle">原因：我想完全掌控自己的代码和数据。</text>
+    </g>
+  </defs>
+
+  <!-- Background with depth gradient -->
+  <rect x="4" y="4" width="892" height="412" rx="18" fill="url(#bg)"/>
+  <rect x="4" y="4" width="892" height="412" rx="18" fill="url(#shine)"/>
+
+  <!-- Blinking border -->
+  <rect x="10" y="10" width="880" height="400" rx="14" fill="none" stroke="#ffe600" stroke-width="6">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Floor shadow under the warning sign -->
+  <ellipse cx="450" cy="132" rx="62" ry="8" fill="#000" opacity="0.35" filter="url(#glow)"/>
+
+  <!-- Warning triangle with extrusion -->
+  <g>
+    <polygon points="452,24 514,130 390,130" fill="#7a5a00" stroke="#7a5a00" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="450,20 512,126 388,126" fill="#ffe600" stroke="#fff6a0" stroke-width="4" stroke-linejoin="round"/>
+    <text x="450" y="111" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="bold" fill="#d10000" text-anchor="middle">!</text>
+    <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Extruded text: depth layers -->
+  <g fill="#4a0000" opacity="0.9">
+    <use href="#copy" transform="translate(1,1)"/>
+    <use href="#copy" transform="translate(2,2)"/>
+    <use href="#copy" transform="translate(3,3)"/>
+    <use href="#copy" transform="translate(4,4)"/>
+    <use href="#copy" transform="translate(5,5)"/>
+    <use href="#copy" transform="translate(6,6)"/>
+  </g>
+
+  <!-- Front text layer with glow -->
+  <g fill="#ffe600" filter="url(#glow)">
+    <use href="#copy"/>
+    <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/>
+  </g>
+</svg>
