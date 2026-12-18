@@ -9,24 +9,6 @@
 <!-- ── BANNER ──────────────────────────────────────────────────────── -->
 <img src="assets/warning.svg" alt="Eduardo Souza Rodrigues" width="100%"/>
 
-<!-- ── BANNER ──────────────────────────────────────────────────────── -->
-<img src="assets/01-banner.svg" alt="Eduardo Souza Rodrigues" width="100%"/>
-
-<!-- ── ABOUT ───────────────────────────────────────────────────────── -->
-<img src="assets/02-about.svg" alt="About Eduardo" width="100%"/>
-
-<!-- ── STACK ───────────────────────────────────────────────────────── -->
-<img src="assets/03-stack.svg" alt="Tech Stack" width="100%"/>
-
-<!-- ── PROJECTS ────────────────────────────────────────────────────── -->
-<img src="assets/04-projects.svg" alt="Projects" width="100%"/>
-
-<!-- ── CERTIFICATIONS ──────────────────────────────────────────────── -->
-<img src="assets/05-certs.svg" alt="Certifications" width="100%"/>
-
-<!-- ── CONNECT / FOOTER ────────────────────────────────────────────── -->
-<img src="assets/06-connect.svg" alt="Connect" width="100%"/>
-
 <br>
 
 <div align="center">
@@ -51,29 +33,17 @@
     </tr>
   </table>
 </div>
-<div>
-<br/>
-My public PGP key, for encrypting messages to me or verifying my signatures.
 
-## Key details
-
-| | |
-|---|---|
-| **Name** | Eduardo Souza Rodrigues |
-| **Key ID** | `0x67D64937065DCA8B` |
-| **Fingerprint** | `4153 DB98 EF02 8C23 9889  46B5 67D6 4937 065D CA8B` |
-| **Algorithm** | Ed25519 (sign) / Curve25519 (encrypt) |
-| **Created** | 2026-07-07 |
-| **Expires** | 2028-07-07 |
+<div style="margin-top: 24px; padding: 18px; border: 1px solid rgba(169,254,247,0.45); border-radius: 16px; background: rgba(127,63,191,0.12);">
+  <div style="font-family:'Courier New',Courier,monospace; font-size: 13px; letter-spacing: 1px; color: #A9FEF7;">
+    <strong>Find me in the universe</strong><br>
+    <strong>Encuéntrame en el universo</strong><br>
+    <strong>Encontre-me no universo</strong><br>
+    <strong>在宇宙中找到我</strong>
+  </div>
+  <div style="margin-top: 12px; font-family:'Courier New',Courier,monospace; font-size: 12px; color: #FFFFFF; overflow-wrap: anywhere;">
+    npub16p9msh3er4e60gvjdayl228s4q83z9cee88renuu9p5x9n7ykzqqayarm6
+  </div>
 </div>
-<br/><br/>
-<!-- ── CONTRIBUTION SNAKE ──────────────────────────────────────────── -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-          srcset="https://raw.githubusercontent.com/eduardo2580/eduardo2580/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)"
-          srcset="https://raw.githubusercontent.com/eduardo2580/eduardo2580/output/github-contribution-grid-snake.svg"/>
-  <img alt="contribution snake" width="100%"
-       src="https://raw.githubusercontent.com/eduardo2580/eduardo2580/output/github-contribution-grid-snake-dark.svg"/>
-</picture>
+
 </div>
